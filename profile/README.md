@@ -1,110 +1,49 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/aero7-open-project/aero7/beta/installer/assets/aero7-logo-circle.png" width="150" alt="Aero7 logo">
+<a href="https://aero7.org/">
+  <img src="https://raw.githubusercontent.com/aero7-open-project/aero7/beta/installer/assets/aero7-logo-circle.png" width="120" alt="Aero7 logo">
+</a>
 
-# AERO7 OPEN PROJECT
+# Aero7 Open Project
 
-### The familiar Aero desktop, rebuilt on modern Linux.
+**The desktop you remember. Reimagined.**
 
-![Beta 2 status](https://img.shields.io/badge/Beta%202-in%20testing-orange?style=for-the-badge)
-[![Arch Linux](https://img.shields.io/badge/Arch-Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white&labelColor=06366B)](https://archlinux.org/)
-[![KDE Plasma 6](https://img.shields.io/badge/KDE-Plasma%206-7EDFF2?style=for-the-badge&logo=kde&logoColor=white&labelColor=075AA6)](https://kde.org/plasma-desktop/)
-[![Wayland](https://img.shields.io/badge/Session-Wayland-7CFF6B?style=for-the-badge&labelColor=064B62)](https://wayland.freedesktop.org/)
-
-[**Beta 2 testing status**](https://github.com/aero7-open-project/aero7/blob/beta/README.md) ·
-[**Documentation**](https://github.com/aero7-open-project/aero7/blob/beta/wiki/Home.md) ·
-[**Draft release notes**](https://github.com/aero7-open-project/aero7/blob/beta/docs/BETA2-RELEASE-NOTES.md) ·
-[**Report a bug**](https://github.com/aero7-open-project/aero7/issues/new/choose)
+[Website](https://aero7.org/) · [Documentation](https://aero7.org/wiki/) · [Testing status](https://aero7.org/wiki/Testing-and-Release) · [Report a problem](https://aero7.org/report-bug)
 
 </div>
 
----
-
-> [!WARNING]
-> **Aero7 Beta 2 has NOT been publicly released.** Bugs are being fixed and
-> stability testing is still in progress. There is no approved public Beta 2
-> ISO download or announced release date. Historical September source tags
-> and VM-tested images do not mean Beta 2 has shipped.
-
-## Aero7 Beta 2 — under development
-
-Aero7 is an independent, open-source Linux distribution that brings the calm,
-glassy desktop spirit of the late 2000s to a modern Arch Linux, Plasma 6 and
-Wayland foundation. Beta 2 joins the dedicated Aero7 Desktop, a Dolphin-based
-File Explorer, familiar system tools, Desktop Gadgets and a guided installer
-into one consistent experience from setup to login.
+Aero7 is an independent, open-source Linux distribution that brings a Windows 7-inspired desktop to Arch Linux, KDE Plasma 6 and Wayland. It pairs a familiar Start menu and taskbar with a Dolphin-based File Explorer, an Aero7 Control Panel, Desktop Gadgets and a guided installer.
 
 <p align="center">
-  <a href="https://github.com/aero7-open-project/aero7/blob/beta/wiki/Screenshot-Gallery.md">
-    <img src="https://raw.githubusercontent.com/aero7-open-project/aero7/beta/docs/website-assets/beta2-final-1080p/beta2-desktop.png" width="900" alt="Aero7 Beta 2 desktop at 1920 by 1080">
+  <a href="https://aero7.org/wiki/Screenshot-Gallery">
+    <img src="https://raw.githubusercontent.com/aero7-open-project/aero7/beta/docs/website-assets/beta2-final-1080p/beta2-desktop.png" width="850" alt="Aero7 desktop with its Start orb, taskbar and Aero-style windows">
   </a>
 </p>
 
-| | |
+## Release status
+
+**Beta 2 (Calm Pond) is still in testing.** Internal images and source tags are not a public release. See [Testing and Release](https://aero7.org/wiki/Testing-and-Release) for the current status and the [official downloads page](https://aero7.org/download) for available images, archives and checksums. If you're trying an available beta, start with a VM or spare machine and read the [installation guide](https://aero7.org/wiki/Installation).
+
+## Explore the source
+
+| Repository | What lives there |
 | --- | --- |
-| **Offline ISO — recommended** | Installs the complete base system without internet and avoids mirror/download delays. |
-| **Online ISO** | Smaller initial download; requires a stable connection throughout package installation. |
-| **Aero7 Desktop** | Windows-inspired Start, taskbar, desktop, login, notifications and window behavior on Wayland. |
-| **Familiar tools** | File Explorer, 45-item Control Panel, Device Manager, Computer Management, Gadgets and optional Programs Center Beta. |
+| [Aero7](https://github.com/aero7-open-project/aero7) | Distribution, ISO tooling, installer, first-boot setup and release documentation |
+| [Desktop](https://github.com/aero7-open-project/aero7-desktop) | Aero7 session, Start menu, taskbar, [theme integration](https://github.com/aero7-open-project/aero7-desktop/tree/testing/theme) and Gadgets |
+| [File Explorer](https://github.com/aero7-open-project/aero7-file-explorer) | Aero7’s Dolphin-based file manager |
+| [Control Panel](https://github.com/aero7-open-project/aero7-control-panel-) | Windows-inspired settings backed by Linux and KDE |
+| [Device Manager](https://github.com/aero7-open-project/aero7-device-manager) | Hardware information and device administration |
+| [Computer Management](https://github.com/aero7-open-project/aero7-computer-management) | System administration console, including Disk Management |
+| [Programs Center](https://github.com/aero7-open-project/aero7-programs-center) | Optional graphical software management |
 
-> [!IMPORTANT]
-> **Beta 2 downloads are not available yet.** When the release is approved,
-> download installation media and checksums only from the
-> [official Aero7 website](https://aero7.miku-dayo.com/).
-> Back up data and verify the target disk before any beta installation.
+The [Aero7 package repository](https://github.com/memegeko/aero7-repo) hosts signed packages.
 
-## Start here
+## Report a problem or contribute
 
-| Destination | What you will find |
-| --- | --- |
-| [**Beta 2 status — testing**](https://github.com/aero7-open-project/aero7/blob/beta/README.md) | Work in progress; no approved public download or release date |
-| [**Draft Beta 2 release notes**](https://github.com/aero7-open-project/aero7/blob/beta/docs/BETA2-RELEASE-NOTES.md) | Candidate features, historical test scope and remaining release gates |
-| [**Aero7 handbook**](https://github.com/aero7-open-project/aero7/blob/beta/wiki/Home.md) | Installation, OOBE, software, troubleshooting, architecture and testing |
-| [**Installation guide**](https://github.com/aero7-open-project/aero7/blob/beta/wiki/Installation.md) | ISO choice, checksum verification, USB/VM setup and disk safety |
-| [**Known issues**](https://github.com/aero7-open-project/aero7/blob/beta/wiki/Known-Issues.md) | Current Beta 2 limitations and workarounds |
+- **Private support:** use the [website form](https://aero7.org/report-bug) and save your ticket number for follow-up.
+- **Public bug reports:** use the [GitHub issue chooser](https://github.com/aero7-open-project/aero7/issues/new/choose). For an installed desktop or app, choose **Desktop or component bug** and include your Aero7 or package version if known. For an ISO or installer problem, include the exact tested ISO filename and checksum.
+- **Security issues:** use the [private reporting instructions](https://github.com/aero7-open-project/aero7/security/policy), not a public issue.
 
-## Project repositories
+Patches, translations and packaging contributions are welcome. Send a focused pull request to the relevant repository and say what you tested. Include the source and redistribution license for third-party code or artwork; do not submit proprietary Microsoft assets.
 
-| Repository | Purpose |
-| --- | --- |
-| [**aero7**](https://github.com/aero7-open-project/aero7) | Distribution, ISO builder, graphical installer, OOBE, release documentation and handbook |
-| [**aero7-desktop**](https://github.com/aero7-open-project/aero7-desktop) | Dedicated Aero7 Wayland session, shell integration, recovery and Desktop Gadgets |
-| [**aero7-file-explorer**](https://github.com/aero7-open-project/aero7-file-explorer) | Maintained KDE Dolphin fork presented as Aero7 File Explorer |
-| [**aero7-control-panel-**](https://github.com/aero7-open-project/aero7-control-panel-) | Windows-inspired Control Panel with real Linux settings backends |
-| [**aero7-device-manager**](https://github.com/aero7-open-project/aero7-device-manager) | Linux hardware information and supported device administration |
-| [**aero7-computer-management**](https://github.com/aero7-open-project/aero7-computer-management) | Computer Management console for storage, services and administration |
-| [**aero7-programs-center**](https://github.com/aero7-open-project/aero7-programs-center) | Optional graphical software installation and update frontend |
-| [**aerothemeplasma**](https://github.com/aero7-open-project/aerothemeplasma) | Aero7-maintained Plasma visual integration |
-
-The installed system also consumes signed packages from the established
-[Aero7 package repository](https://github.com/memegeko/aero7-repo).
-
-## Contributing
-
-Aero7 welcomes focused bug reports, tested fixes, translations, packaging work
-and verified application integrations. Choose the repository responsible for
-the component, read its documentation and open a focused pull request with the
-exact test environment and results. Third-party code and artwork must include
-their origin and redistribution license; do not submit proprietary Microsoft
-assets.
-
-## Independence and trademarks
-
-Aero7 and the Aero7 Open Project are independent open-source projects. They are
-not affiliated with, authorized, sponsored, endorsed or approved by Microsoft
-Corporation. Microsoft, Windows and the Windows logo are trademarks of the
-Microsoft group of companies. Aero7 recreates interface ideas using open-source
-components and does not include a licensed copy of Microsoft Windows.
-
----
-
-<div align="center">
-
-### <sub>MODERN LINUX · CLASSIC AERO SPIRIT · OPEN DEVELOPMENT</sub>
-
-[Website](https://aero7.miku-dayo.com/) ·
-[Beta 2: in testing](https://github.com/aero7-open-project/aero7/blob/beta/README.md) ·
-[Documentation](https://github.com/aero7-open-project/aero7/blob/beta/wiki/Home.md) ·
-[Source](https://github.com/aero7-open-project/aero7)
-
-</div>
+Aero7 is independent and is not affiliated with or endorsed by Microsoft. Windows is a trademark of Microsoft.
